@@ -1,3 +1,2 @@
 # FirstDemo
-this is my first git repo
-Author : Kamalakar Yata
+this is my first git repo <br/>Author : Kamalakar Yata
